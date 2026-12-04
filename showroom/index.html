@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bardia: engineering showroom</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="styles.css">
+<script type="importmap">{"imports":{"three":"./vendor/three.module.min.js","three/addons/":"./vendor/addons/"}}</script>
+<script type="module" src="play.js"></script>
+</head>
+<body>
+<header>
+<h1>Tools that check their own work</h1>
+<p>Local-first automation, agent verification and interactive STEM simulators.</p>
+<nav aria-label="Sections"><a href="#pillars">Pins</a><a href="#access">Accessibility</a></nav>
+</header>
+<main>
+<section aria-labelledby="hero-h">
+<h2 id="hero-h">Asset viewer</h2>
+<div id="hero">
+<img src="poster.png" width="1000" height="490" alt="Grey 3D shield standing on a rectangular base">
+<canvas id="canvas" role="img" aria-label="Rotating 3D view of the selected model"></canvas>
+</div>
+<button id="play" class="btn" type="button" hidden>Play 3D</button>
+<div id="models" role="group" aria-label="Choose a model" hidden>
+<button class="btn" type="button" data-model="verifier-shield" aria-pressed="true">Verifier shield</button>
+<button class="btn" type="button" data-model="valve-gate" aria-pressed="false">Valve gate</button>
+<button class="btn" type="button" data-model="pipeline-node" aria-pressed="false">Pipeline node</button>
+<button class="btn" type="button" data-model="bus-segment" aria-pressed="false">Bus segment</button>
+<button class="btn" type="button" data-model="tier-slab" aria-pressed="false">Tier slab</button>
+</div>
+<p id="status" role="status"></p>
+<p>The still image needs no script. three.js and the models load only after Play is pressed. With reduced motion set, the still image stays.</p>
+</section>
+
+<section aria-labelledby="pillars">
+<h2 id="pillars">Six pinned repositories</h2>
+<ul class="grid">
+<li class="card"><p class="tag">Pin 1</p><h3>ai-courier</h3><p>Review step for update packages passed between coding agents.</p><a href="https://github.com/mundaneb3at/ai-courier">github.com/mundaneb3at/ai-courier</a></li>
+<li class="card"><p class="tag">Pin 2</p><h3>codex-token-tracker</h3><p>Terminal report for inspecting token usage across session records.</p><a href="https://github.com/mundaneb3at/codex-token-tracker">github.com/mundaneb3at/codex-token-tracker</a></li>
+<li class="card"><p class="tag">Pin 3</p><h3>brain-index</h3><p>Local text index for finding a passage and its source note.</p><a href="https://github.com/mundaneb3at/brain-index">github.com/mundaneb3at/brain-index</a></li>
+<li class="card"><p class="tag">Pin 4</p><h3>coach-cue-engine</h3><p>Scheduled cue delivery design with a check for repeated requests.</p><a href="https://github.com/mundaneb3at/coach-cue-engine">github.com/mundaneb3at/coach-cue-engine</a></li>
+<li class="card"><p class="tag">Pin 5</p><h3>AI-Starter-Kit</h3><p>Windows workspace starter kit and Setup Lite playbooks for AI coding tools.</p><a href="https://github.com/mundaneb3at/ai-starter-kit">github.com/mundaneb3at/ai-starter-kit</a></li>
+<li class="card"><p class="tag">Pin 6</p><h3>session-backbone</h3><p>Command-line tools for auditable AI session records.</p><a href="https://github.com/mundaneb3at/session-backbone">github.com/mundaneb3at/session-backbone</a></li>
+</ul>
+</section>
+
+
+</main>
+<footer>
+<h2 id="access">Accessibility</h2>
+<p>Design target: controls and standalone links are at least 44x44 CSS px, the WCAG 2.2 AAA size (SC 2.5.5). The AA minimum is 24x24 (SC 2.5.8). Motion starts only on request and can be paused.</p>
+<p>This is a target-size statement, not a conformance claim. No axe-core, screen-reader or browser test has been run on this build.</p>
+<p>3D rendering uses three.js under the MIT licence: <a href="vendor/three-LICENSE.txt">licence text</a>.</p>
+</footer>
+</body>
+</html>
